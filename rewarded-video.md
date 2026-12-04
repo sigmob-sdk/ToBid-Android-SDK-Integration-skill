@@ -16,6 +16,7 @@ import com.windmill.sdk.reward.WMRewardInfo;
 ## Quick Start
 
 ```java
+// 服务端激励校验确有需要且用户已获告知/授权时，传入最小化的非直接身份标识。
 WMRewardAdRequest request = new WMRewardAdRequest("PLACEMENT_ID", "USER_ID", null);
 WMRewardAd rewardAd = new WMRewardAd(activity, request);
 rewardAd.setRewardAdListener(new WMRewardAdListener() { ... });

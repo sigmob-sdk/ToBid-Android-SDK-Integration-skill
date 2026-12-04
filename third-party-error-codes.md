@@ -13,6 +13,8 @@
 
 ## 渠道参考表
 
+## 2. 第三方广告网络错误码信息说明
+
 ### 2.1 Sigmob
 
 | Error Code | Error Message                            | 备注                                                                             |

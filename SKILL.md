@@ -1,11 +1,11 @@
 ---
-version: 1.1.1
+version: 1.1.2
 displayName: ToBid Android SDK Integration
 name: ToBid-Android-SDK-Integration
-description: Use when integrating or upgrading the ToBid (WindMill) Android advertising SDK, implementing splash, rewarded video, interstitial, banner, or native ads, configuring privacy controls and permissions, or diagnosing initialization, loading, display, reward, or rendering failures.
+description: Use when integrating or upgrading the ToBid (WindMill) Android advertising SDK, implementing splash, rewarded video, interstitial, banner, or native ads, configuring privacy controls and permissions, creating custom channel adapters from third-party ad SDKs, or diagnosing initialization, loading, display, reward, or rendering failures.
 metadata:
   author: 王俊拯
-  version: 1.1.1
+  version: 1.1.2
 ---
 
 # ToBid Android SDK 集成指南
@@ -70,6 +70,7 @@ rewardAd.loadAd();
 | Banner | [banner-ads.md](banner-ads.md) | WMBannerView、自动刷新、轮播动画 |
 | 原生 | [native-ads.md](native-ads.md) | WMNativeAd、模板/自渲染、bindViewForInteraction、媒体视图 |
 | 原转自定义模板 | [native-mixed-custom-template.md](native-mixed-custom-template.md) | 原生自渲染素材混出开屏、激励视频、插屏和 Banner，自定义 View 实现 |
+| 自定义渠道 Adapter | [custom-channel-adapter.md](custom-channel-adapter.md) | 从第三方 SDK 文档映射到 WMCustom 接口、生成适配器模块、Bidding/回调处理与编译验证 |
 | 公共模型 | [common-models.md](common-models.md) | AdInfo、WindMillError、WMRewardInfo、WMAdSourceStatusListener、WMAdFilter、枚举 |
 | 错误码 | [error-codes.md](error-codes.md) | ToBid 聚合错误码（800010-800170）、聚合子码与处理策略 |
 | 三方渠道错误码 | [third-party-error-codes.md](third-party-error-codes.md) | Sigmob、穿山甲、优量汇、百度、快手及其他渠道错误码；按渠道来源定位 |
